@@ -1,0 +1,12 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="flagpost logo">
+  <title>flagpost</title>
+  <!-- ground line -->
+  <rect x="30" y="98" width="60" height="6" rx="3" fill="#2b2622"/>
+  <!-- post -->
+  <rect x="41" y="20" width="7" height="80" rx="3.5" fill="#2b2622"/>
+  <!-- flag: a folded pennant in the brand amber, with a darker fold for depth -->
+  <path d="M48 24 H92 L80 39 L92 54 H48 Z" fill="#d9822b"/>
+  <path d="M80 39 L92 24 V54 Z" fill="#b96a1d"/>
+  <!-- finial -->
+  <circle cx="44.5" cy="18" r="6" fill="#2f7e78"/>
+</svg>
